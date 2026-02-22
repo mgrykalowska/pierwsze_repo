@@ -1,0 +1,3 @@
+Start projektu 
+Dane b©d¥ w data/ 
+Skrypty b©d¥ w scripts/ 
